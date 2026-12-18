@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Account</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+    <div class="container">
+
+        <h2>Create Account</h2>
+
+        <form action="#" method="POST">
+
+            <div class="row">
+                <div class="input-group">
+                    <label>First name *</label>
+                    <input type="text" placeholder="Enter your first name" required>
+                </div>
+
+                <div class="input-group">
+                    <label>Last name</label>
+                    <input type="text" placeholder="Enter your last name">
+                </div>
+            </div>
+
+            <div class="input-group">
+                <label>Email *</label>
+                <input type="email" placeholder="Enter your email" required>
+            </div>
+
+            <div class="row">
+                <div class="input-group">
+                    <label>Password *</label>
+                    <input type="password" placeholder="Enter your password" required>
+                </div>
+
+                <div class="input-group">
+                    <label>Confirm Password *</label>
+                    <input type="password" placeholder="Confirm password" required>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="input-group">
+                    <label>Gender:</label>
+                    <div class="options">
+                        <input type="radio" name="gender" value="male"> Male
+                        <input type="radio" name="gender" value="female"> Female
+                    </div>
+                </div>
+
+                <div class="input-group">
+                    <label>Hobbies</label>
+                    <div class="options">
+                        <input type="checkbox" value="music"> Music
+                        <input type="checkbox" value="sports"> Sports
+                        <input type="checkbox" value="travel"> Travel
+                        <input type="checkbox" value="movies"> Movies
+                    </div>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="input-group">
+                    <label>Source of Income</label>
+                    <select>
+                        <option>Employed</option>
+                        <option>Business</option>
+                        <option>Student</option>
+                        <option>Other</option>
+                    </select>
+                </div>
+
+                <div class="input-group">
+                    <label>Income</label>
+                    <div class="income">
+                        <input type="range" min="0" max="100000" value="20000">
+                        <span>20K</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="input-group">
+                    <label>Upload Profile Picture</label>
+                    <input type="file">
+                </div>
+
+                <div class="input-group">
+                    <label>Age</label>
+                    <input type="number" value="18">
+                </div>
+            </div>
+
+            <div class="input-group">
+                <label>Bio</label>
+                <textarea rows="4" placeholder="Write something about yourself"></textarea>
+            </div>
+
+            <button type="submit">Create Account</button>
+
+        </form>
+
+    </div>
+
+</body>
+</html>
